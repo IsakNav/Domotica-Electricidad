@@ -1,0 +1,20 @@
+# ==============================================================================
+# Archivos ignorados por Git
+# ==============================================================================
+
+# Variables de entorno — NUNCA subir credenciales reales
+.env
+*.env.local
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# ZIPs de despliegue generados por deploy/build.sh
+dist/
+
+# Carpetas placeholder vacías (se mantienen vía .gitkeep)
+# (No ignorar los .gitkeep)
